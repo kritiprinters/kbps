@@ -1,25 +1,20 @@
 
-/* =========================================
-   KBPS - PREMIUM CORPORATE DESIGN
-   Navy Blue + Luxury Gold + White
-   ========================================= */
+/* =====================================
+   KBPS PREMIUM CORPORATE THEME
+   Navy Blue + Gold + White
+   ===================================== */
 
 :root {
-  --kbps-navy: #101d36;
-  --kbps-navy-light: #1c3152;
-  --kbps-gold: #c9a45c;
-  --kbps-gold-light: #e5ca8c;
-  --kbps-white: #ffffff;
-  --kbps-bg: #f5f6f9;
-  --kbps-text: #202b3d;
-  --kbps-muted: #697589;
-  --kbps-border: #e5e8ee;
-  --kbps-shadow: 0 12px 35px rgba(16,29,54,.09);
-}
-
-/* Global */
-* {
-  box-sizing: border-box;
+  --navy: #101d36;
+  --navy-light: #1c3152;
+  --gold: #c9a45c;
+  --gold-light: #e5ca8c;
+  --white: #ffffff;
+  --background: #f5f6f9;
+  --text: #202b3d;
+  --muted: #697589;
+  --border: #e5e8ee;
+  --shadow: 0 12px 35px rgba(16,29,54,.09);
 }
 
 html {
@@ -28,98 +23,83 @@ html {
 }
 
 body {
-  background: var(--kbps-white);
-  color: var(--kbps-text);
+  background: var(--white);
+  color: var(--text);
   font-family: "DM Sans", sans-serif;
   line-height: 1.7;
 }
 
-h1, h2, h3, .brand, .footer-brand {
+h1, h2, h3 {
   font-family: "Manrope", sans-serif;
+  font-weight: 900;
 }
 
-a {
-  transition: color .25s ease;
-}
-
-/* Header */
+/* HEADER */
 .site-header {
-  background: var(--kbps-white);
-  border-bottom: 1px solid var(--kbps-border);
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
   box-shadow: 0 5px 25px rgba(16,29,54,.07);
 }
 
 .brand {
-  color: var(--kbps-navy);
+  color: var(--navy);
   font-weight: 900;
 }
 
 .brand-mark {
-  background: var(--kbps-navy);
-  color: var(--kbps-gold);
-  border: 2px solid var(--kbps-gold);
+  background: var(--navy);
+  color: var(--gold);
+  border: 2px solid var(--gold);
 }
 
 nav a {
-  color: var(--kbps-navy);
+  color: var(--navy);
   font-weight: 800;
 }
 
 nav a:hover {
-  color: var(--kbps-gold);
+  color: var(--gold);
 }
 
-/* Hero Banner */
+/* HERO */
 .hero {
   background:
     radial-gradient(circle at 85% 20%, rgba(201,164,92,.2), transparent 30%),
-    linear-gradient(120deg, #0b172d, #1c3152 70%, #253d60);
-  color: var(--kbps-white);
+    linear-gradient(120deg, #0b172d, #1c3152);
+  color: var(--white);
 }
 
 .hero-shade {
   background: linear-gradient(
     90deg,
     rgba(9,20,39,.96),
-    rgba(16,29,54,.82) 60%,
+    rgba(16,29,54,.82),
     rgba(16,29,54,.35)
   );
 }
 
-.hero .eyebrow {
-  color: var(--kbps-gold-light);
-}
-
-.eyebrow,
-.section-kicker {
-  color: #a47d35;
-  font-weight: 900;
-  letter-spacing: 2px;
-}
-
 .hero h1 {
-  color: var(--kbps-white);
+  color: var(--white);
   font-weight: 900;
 }
 
 .hero h1 span,
 h2 span {
-  color: var(--kbps-gold);
+  color: var(--gold);
 }
 
 .hero p {
   color: #e3e8f0;
 }
 
-.hero:after {
-  border-color: rgba(201,164,92,.25);
+.eyebrow,
+.section-kicker {
+  color: var(--gold);
+  font-weight: 900;
+  letter-spacing: 2px;
 }
 
-.hero-dots button.active {
-  background: var(--kbps-gold);
-}
-
-/* Buttons */
+/* BUTTONS */
 .btn {
   border-radius: 7px;
   font-weight: 800;
@@ -128,91 +108,81 @@ h2 span {
 
 .btn:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(16,29,54,.16);
+  box-shadow: var(--shadow);
 }
 
 .btn-primary {
-  background: var(--kbps-gold);
-  color: var(--kbps-navy);
+  background: var(--gold);
+  color: var(--navy);
 }
 
 .btn-primary:hover {
-  background: var(--kbps-gold-light);
+  background: var(--gold-light);
 }
 
 .btn-light {
-  background: var(--kbps-white);
-  color: var(--kbps-navy);
+  background: var(--white);
+  color: var(--navy);
 }
 
 .btn-outline {
-  border: 1px solid var(--kbps-gold);
-  color: var(--kbps-white);
+  border: 1px solid var(--gold);
+  color: var(--white);
 }
 
 .btn-outline:hover {
-  background: var(--kbps-gold);
-  color: var(--kbps-navy);
+  background: var(--gold);
+  color: var(--navy);
 }
 
-.btn-outline-dark {
-  border-color: var(--kbps-navy);
-  color: var(--kbps-navy);
-}
-
-/* General Sections */
+/* SECTIONS */
 .section {
   padding-top: 95px;
   padding-bottom: 95px;
 }
 
 .section h2 {
-  color: var(--kbps-navy);
-  font-weight: 900;
+  color: var(--navy);
 }
 
 .section-lead,
 .about-layout p {
-  color: var(--kbps-muted);
+  color: var(--muted);
 }
 
-/* About */
+/* ABOUT */
 .about-image {
   background: linear-gradient(135deg, #f5ead2, #e8edf5);
-  border: 1px solid var(--kbps-border);
+  border: 1px solid var(--border);
   border-radius: 15px;
-  box-shadow: var(--kbps-shadow);
-}
-
-.image-placeholder {
-  color: var(--kbps-gold);
+  box-shadow: var(--shadow);
 }
 
 .about-layout h3 {
-  color: var(--kbps-navy);
+  color: var(--navy);
 }
 
 .feature-list i {
-  color: var(--kbps-gold);
+  color: var(--gold);
 }
 
-/* Services */
+/* SERVICES */
 .services {
-  background: #f5f6f9;
+  background: var(--background);
 }
 
 .service-card {
-  background: var(--kbps-white);
-  border: 1px solid var(--kbps-border);
+  background: var(--white);
+  border: 1px solid var(--border);
   border-radius: 12px;
   box-shadow: 0 5px 18px rgba(16,29,54,.035);
   transition: all .3s ease;
 }
 
 .service-card:hover {
-  border-color: var(--kbps-gold);
+  border-color: var(--gold);
   transform: translateY(-6px);
-  box-shadow: var(--kbps-shadow);
+  box-shadow: var(--shadow);
 }
 
 .service-card > i {
@@ -222,17 +192,16 @@ h2 span {
 }
 
 .service-card h3 {
-  color: var(--kbps-navy);
-  font-weight: 800;
+  color: var(--navy);
 }
 
 .service-card p {
-  color: var(--kbps-muted);
+  color: var(--muted);
 }
 
-/* Gallery */
+/* GALLERY */
 .gallery {
-  background: var(--kbps-white);
+  background: var(--white);
 }
 
 .gallery-item {
@@ -247,21 +216,24 @@ h2 span {
 }
 
 .gallery-caption {
-  background: linear-gradient(transparent, rgba(10,22,42,.88));
+  background: linear-gradient(
+    transparent,
+    rgba(10,22,42,.88)
+  );
 }
 
 .gallery-empty {
-  background: #f5f6f9;
-  color: var(--kbps-muted);
-  border: 1px solid var(--kbps-border);
+  background: var(--background);
+  color: var(--muted);
+  border: 1px solid var(--border);
 }
 
-/* Contact */
+/* CONTACT */
 .contact {
   background:
     radial-gradient(circle at 90% 10%, rgba(201,164,92,.12), transparent 30%),
     linear-gradient(120deg, #0b172d, #1c3152);
-  color: var(--kbps-white);
+  color: var(--white);
 }
 
 .contact-card,
@@ -273,7 +245,7 @@ h2 span {
 
 .contact-card h3,
 .contact-note h3 {
-  color: var(--kbps-white);
+  color: var(--white);
 }
 
 .contact-card > a:not(.btn) {
@@ -282,12 +254,12 @@ h2 span {
 
 .contact-card > a i,
 .big-icon {
-  color: var(--kbps-gold);
+  color: var(--gold);
 }
 
 .partner-avatar {
-  background: var(--kbps-gold);
-  color: var(--kbps-navy);
+  background: var(--gold);
+  color: var(--navy);
 }
 
 .contact-note p {
@@ -295,10 +267,10 @@ h2 span {
 }
 
 .text-link {
-  color: var(--kbps-gold-light);
+  color: var(--gold-light);
 }
 
-/* Feedback Form */
+/* FEEDBACK */
 .feedback {
   background: #f7f8fa;
 }
@@ -311,9 +283,8 @@ h2 span {
 #loginForm input {
   border: 1px solid #d8dee8;
   border-radius: 7px;
-  background: var(--kbps-white);
-  color: var(--kbps-text);
-  transition: border .2s ease, box-shadow .2s ease;
+  background: var(--white);
+  color: var(--text);
 }
 
 .feedback-form input:focus,
@@ -322,102 +293,80 @@ h2 span {
 .admin-form textarea:focus,
 .admin-form select:focus,
 #loginForm input:focus {
-  border-color: var(--kbps-gold);
+  border-color: var(--gold);
   box-shadow: 0 0 0 3px rgba(201,164,92,.15);
   outline: none;
 }
 
-.feedback-form label,
-.admin-form label,
-#loginForm label {
-  color: var(--kbps-navy);
-}
-
-/* Footer */
+/* FOOTER */
 footer {
   background: #091426;
   color: #cbd3df;
-  border-top: 3px solid var(--kbps-gold);
+  border-top: 3px solid var(--gold);
 }
 
 .footer-brand {
-  color: var(--kbps-gold-light);
+  color: var(--gold-light);
 }
 
-/* Floating WhatsApp */
+/* WHATSAPP */
 .floating-whatsapp {
   background: #20bd68;
   box-shadow: 0 8px 25px rgba(0,0,0,.2);
-  transition: transform .2s ease;
 }
 
 .floating-whatsapp:hover {
   transform: scale(1.08);
 }
 
-/* Admin Modal */
+/* ADMIN PANEL */
 .modal {
   background: rgba(7,17,34,.82);
 }
 
 .modal-panel {
-  border: 1px solid var(--kbps-gold);
+  border: 1px solid var(--gold);
   border-radius: 14px;
   box-shadow: 0 25px 80px rgba(0,0,0,.3);
 }
 
 .modal-panel h2 {
-  color: var(--kbps-navy);
+  color: var(--navy);
 }
 
 .modal-close {
-  background: #f5f6f9;
-  color: var(--kbps-navy);
+  background: var(--background);
+  color: var(--navy);
 }
 
 .admin-tabs {
-  border-bottom: 1px solid var(--kbps-border);
-}
-
-.admin-tabs button {
-  color: var(--kbps-muted);
+  border-bottom: 1px solid var(--border);
 }
 
 .admin-tabs button.active {
   color: #a47d35;
-  border-bottom: 2px solid var(--kbps-gold);
+  border-bottom: 2px solid var(--gold);
 }
 
 .admin-media {
-  border: 1px solid var(--kbps-border);
+  border: 1px solid var(--border);
   border-radius: 9px;
 }
 
-.admin-media button {
-  background: #fff0ed;
-  color: #b93824;
-}
-
-.feedback-entry {
-  border-bottom: 1px solid var(--kbps-border);
-}
-
-/* Mobile Navigation */
+/* MOBILE */
 @media(max-width:680px) {
   nav {
-    background: var(--kbps-white);
-    border-top: 2px solid var(--kbps-gold);
+    background: var(--white);
+    border-top: 2px solid var(--gold);
     box-shadow: 0 12px 25px rgba(16,29,54,.12);
   }
 
   .menu-toggle {
-    color: var(--kbps-navy);
+    color: var(--navy);
   }
 
   .hero {
-    background:
-      radial-gradient(circle at 85% 15%, rgba(201,164,92,.2), transparent 30%),
-      linear-gradient(135deg, #0b172d, #1c3152);
+    background: linear-gradient(135deg, #0b172d, #1c3152);
   }
 
   .service-card,
@@ -426,12 +375,7 @@ footer {
   }
 }
 
-/* Small Screen Improvements */
 @media(max-width:390px) {
-  .brand {
-    color: var(--kbps-navy);
-  }
-
   .hero h1 {
     font-size: 38px;
   }
